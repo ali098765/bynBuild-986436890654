@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">F</string>
+    <string name="channel_name">Audio capture</string>
+    <string name="notif_title">F</string>
+    <string name="notif_connecting">Connecting to translation…</string>
+    <string name="notif_connected">Live translation is active</string>
+    <string name="header_subtitle">Live translation and dubbing for your phone</string>
+    <string name="telegram_label">Telegram: @UCIRANIR</string>
+    <string name="telegram_url">https://t.me/uciranir</string>
+
+    <string name="keys_title">Gemini API keys</string>
+    <string name="keys_count">%d keys</string>
+    <string name="keys_hint">Keys are used in order. When one reaches its limit, the next one is used automatically.</string>
+    <string name="keys_empty">No keys yet. Add at least one key to start.</string>
+    <string name="key_input_hint">Paste a Gemini API key</string>
+    <string name="add_key">Add</string>
+    <string name="delete_key">Delete</string>
+    <string name="delete_key_title">Delete this key?</string>
+    <string name="delete_key_message">The key will be removed from this phone.</string>
+    <string name="key_empty">Enter a key first</string>
+    <string name="key_duplicate">This key is already added</string>
+
+    <string name="language_label">Target language</string>
+    <string name="language_hint">Language</string>
+    <string name="output_label">Output</string>
+    <string name="output_both">Dub and subtitles</string>
+    <string name="output_dub">Dub only</string>
+    <string name="output_subs">Subtitles only</string>
+    <string name="auto_duck">Lower original audio while dubbing</string>
+
+    <string name="start">Start</string>
+    <string name="stop">Stop</string>
+    <string name="overlay_permission">Allow subtitles overlay</string>
+    <string name="show_transcripts">Transcripts</string>
+    <string name="transcripts_title">Saved transcripts</string>
+    <string name="transcripts_empty">No text yet. Start the translation to see it here.</string>
+    <string name="transcripts_copy_all">Copy all</string>
+    <string name="transcripts_copied">Copied</string>
+    <string name="keep_languages_button">Not dubbed: %1$s</string>
+    <string name="keep_languages_title">Languages not dubbed</string>
+    <string name="keep_languages_none">None</string>
+
+    <string name="status_idle">Ready</string>
+    <string name="status_running">Translating device audio…</string>
+    <string name="status_denied">Screen capture permission was denied</string>
+    <string name="status_no_mic">Audio recording permission is required</string>
+    <string name="status_no_key">Add at least one Gemini API key</string>
+
+    <string name="conn_idle">Idle</string>
+    <string name="conn_connecting">Connecting</string>
+    <string name="conn_ready">Connected</string>
+    <string name="conn_reconnecting">Reconnecting</string>
+    <string name="conn_waiting">Waiting</string>
+    <string name="conn_stopped">Stopped</string>
+    <string name="conn_error">Connection lost</string>
+    <string name="hint_no_sound">No sound is coming from the device right now.</string>
+    <string name="hint_waiting_translation">Audio is being sent. Waiting for the translation…</string>
+    <string name="hint_waiting_keys">All keys are temporarily limited. Translation resumes automatically.</string>
+
+    <string name="details_connection">Connection</string>
+    <string name="details_sent">Audio packets sent</string>
+    <string name="details_dub">Dub packets received</string>
+    <string name="details_source">Original</string>
+    <string name="details_translated">Translation</string>
+    <string name="output_button">Output: %1$s</string>
+    <string name="output_dialog_title">Choose output</string>
+    <string name="lower_on">Lower original: On</string>
+    <string name="lower_off">Lower original: Off</string>
+    <string name="stats_format">Sent %1$d · Dub %2$d</string>
+    <string name="language_button">Language: %1$s</string>
+    <string name="get_key">Get key</string>
+    <string name="get_key_url">https://aistudio.google.com/app/apikey</string>
+    <string name="mute_dub">Mute dub voice</string>
+    <string name="unmute_dub">Unmute dub voice</string>
+    <string name="voice_label">Dub voice</string>
+    <string name="voice_female">Female</string>
+    <string name="voice_male">Male</string>
+    <string name="voice_both">Both</string>
+    <string name="style_hint">Style: lively, intimate, calm…</string>
+    <string name="apply_note">Model, voice and style apply on the next start. Voice and style need the new model.</string>
+    <string name="old_model">This key cannot use the new model, so voice and style are unavailable.</string>
+    <string name="crash_title">The app crashed last time</string>
+    <string name="ok">OK</string>
+    <string name="model_old">Model: old (3.5)</string>
+    <string name="model_new">Model: new (4) - voice and style</string>
+    <string name="model_title">Choose model</string>
+</resources>

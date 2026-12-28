@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.UcDub" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">#FFB84D</item>
+        <item name="colorOnPrimary">#2A0B52</item>
+        <item name="colorSecondaryContainer">#7B3FD1</item>
+        <item name="colorOnSecondaryContainer">#FFFFFF</item>
+        <item name="colorSurface">#2A0B52</item>
+        <item name="colorOnSurface">#FFFFFF</item>
+        <item name="colorOnSurfaceVariant">#D5C2F0</item>
+        <item name="colorOutline">#A875E8</item>
+        <item name="colorOutlineVariant">#6A35A8</item>
+        <item name="colorSurfaceContainerLow">#3B1466</item>
+        <item name="colorSurfaceContainer">#3B1466</item>
+        <item name="colorSurfaceContainerHigh">#3B1466</item>
+        <item name="android:colorBackground">#2A0B52</item>
+        <item name="android:statusBarColor">#2A0B52</item>
+        <item name="android:navigationBarColor">#2A0B52</item>
+    </style>
+</resources>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">F</string>
+    <string name="channel_name">ضبط صدا</string>
+    <string name="notif_title">F</string>
+    <string name="notif_connecting">در حال اتصال به ترجمه…</string>
+    <string name="notif_connected">ترجمه زنده فعال است</string>
+    <string name="header_subtitle">ترجمه و دوبله زنده صدای گوشی</string>
+    <string name="telegram_label">Telegram: @UCIRANIR</string>
+    <string name="telegram_url">https://t.me/uciranir</string>
+
+    <string name="keys_title">کلیدهای API جمینای</string>
+    <string name="keys_count">%d کلید</string>
+    <string name="keys_hint">کلیدها به ترتیب استفاده می‌شوند. وقتی یکی به محدودیت برسد، کلید بعدی خودکار جایگزین می‌شود.</string>
+    <string name="keys_empty">هنوز کلیدی ثبت نشده. برای شروع حداقل یک کلید اضافه کنید.</string>
+    <string name="key_input_hint">کلید API جمینای را وارد کنید</string>
+    <string name="add_key">افزودن</string>
+    <string name="delete_key">حذف</string>
+    <string name="delete_key_title">این کلید حذف شود؟</string>
+    <string name="delete_key_message">این کلید از این گوشی پاک می‌شود.</string>
+    <string name="key_empty">ابتدا کلید را وارد کنید</string>
+    <string name="key_duplicate">این کلید قبلاً اضافه شده</string>
+
+    <string name="language_label">زبان مقصد</string>
+    <string name="language_hint">زبان</string>
+    <string name="output_label">خروجی</string>
+    <string name="output_both">دوبله و زیرنویس</string>
+    <string name="output_dub">فقط دوبله</string>
+    <string name="output_subs">فقط زیرنویس</string>
+    <string name="auto_duck">کاهش خودکار صدای اصلی هنگام دوبله</string>
+
+    <string name="start">شروع</string>
+    <string name="stop">توقف</string>
+    <string name="overlay_permission">اجازه نمایش زیرنویس</string>
+    <string name="show_transcripts">متن‌ها</string>
+    <string name="transcripts_title">متن‌های ذخیره‌شده</string>
+    <string name="transcripts_empty">هنوز متنی ذخیره نشده. ترجمه را شروع کنید.</string>
+    <string name="transcripts_copy_all">کپی همه</string>
+    <string name="transcripts_copied">کپی شد</string>
+    <string name="keep_languages_button">بدون دوبله: %1$s</string>
+    <string name="keep_languages_title">زبان‌های بدون دوبله</string>
+    <string name="keep_languages_none">هیچ</string>
+
+    <string name="status_idle">آماده</string>
+    <string name="status_running">در حال ترجمه صدای گوشی…</string>
+    <string name="status_denied">اجازه ضبط صفحه داده نشد</string>
+    <string name="status_no_mic">اجازه ضبط صدا لازم است</string>
+    <string name="status_no_key">حداقل یک کلید جمینای اضافه کنید</string>
+
+    <string name="conn_idle">بیکار</string>
+    <string name="conn_connecting">در حال اتصال</string>
+    <string name="conn_ready">متصل</string>
+    <string name="conn_reconnecting">در حال اتصال مجدد</string>
+    <string name="conn_waiting">در انتظار</string>
+    <string name="conn_stopped">متوقف شده</string>
+    <string name="conn_error">اتصال قطع شد</string>
+    <string name="hint_no_sound">در حال حاضر صدایی از گوشی گرفته نمی‌شود.</string>
+    <string name="hint_waiting_translation">صدا ارسال می‌شود. منتظر ترجمه هستیم…</string>
+    <string name="hint_waiting_keys">همه کلیدها موقتاً محدود شده‌اند. ترجمه خودکار ادامه پیدا می‌کند.</string>
+
+    <string name="details_connection">وضعیت</string>
+    <string name="details_sent">بسته‌های صوتی ارسالی</string>
+    <string name="details_dub">بسته‌های دوبله دریافتی</string>
+    <string name="details_source">متن اصلی</string>
+    <string name="details_translated">ترجمه</string>
+    <string name="output_button">خروجی: %1$s</string>
+    <string name="output_dialog_title">انتخاب خروجی</string>
+    <string name="lower_on">کاهش صدای اصلی: روشن</string>
+    <string name="lower_off">کاهش صدای اصلی: خاموش</string>
+    <string name="stats_format">ارسال %1$d · دوبله %2$d</string>
+    <string name="language_button">زبان: %1$s</string>
+    <string name="get_key">دریافت کلید</string>
+    <string name="get_key_url">https://aistudio.google.com/app/apikey</string>
+    <string name="mute_dub">کتم صدای دوبله</string>
+    <string name="unmute_dub">پخش صدای دوبله</string>
+</resources>

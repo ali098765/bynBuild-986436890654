@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_primary">#8B2FE0</color>
+    <color name="brand_accent">#E0338C</color>
+    <color name="brand_on_gradient">#FFFFFFFF</color>
+    <color name="brand_on_gradient_muted">#D9FFFFFF</color>
+    <color name="glass_white">#33FFFFFF</color>
+    <color name="telegram_blue">#229ED9</color>
+    <color name="status_ok">#8CF5A8</color>
+    <color name="status_warn">#FFB84D</color>
+    <color name="status_error">#FF7A8A</color>
+    <color name="toggle_off">#55248C</color>
+    <color name="toggle_off_text">#FFFFFF</color>
+    <!-- Kept only so the leftover drawables still link; safe to remove with them. -->
+    <color name="pill_bg">#33FFFFFF</color>
+    <color name="level_track">#22000000</color>
+</resources>
